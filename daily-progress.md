@@ -1,0 +1,36 @@
+#### 22/05/18
+* Allotment of projects
+* Meetings with mentors
+* Importance and Goals are decided
+* Creating new [AWS](https://aws.amazon.com) account
+* Installing and Setting up environment for [iot-platform](https://github.com/manjrekarom/iot-platform)
+
+#### 23/05/18
+* Understanding existing backend code of iot-platform.
+* Getting to know about REST API calls
+* Exploring and reading about chatbots is started
+
+#### 24/05/18
+* Meeting with mentors and understanding project flow 👍 
+* Introduction to [Dialogflow](https://dialogflow.com) and [Rasa NLU](http://rasa.com/)
+* Creating basic Dialogflow agent with single intent
+* Points to choose DialogFlow over Rasa NLU are figured out.
+* Fulfillment of DialogFlow using web-hook is studied
+
+#### 25/05/18 
+* Implementation of web-hook in [AWS Lambda](https://aws.amazon.com/lambda/) in JS
+* Challenge : Implementing web-hook with outbound internet access for calling iot-platform apis
+* Approaches : 
+  1. web-hook in iot-platform using Java Jersey-endpoint.
+  2. Using [Google Cloud Functions](https://cloud.google.com/functions/) over AWS lambda
+* Implemented web-hook in Google Cloud Function in JS
+
+#### 26/06/18
+* Understanding the need of [OAuth2](https://developers.google.com/identity/protocols/OAuth2) for account linking in chatbot
+* Implemented OAuth2 implicit authentication for Google Assistant by creating Java Jersey-endpoint
+* Challenge : Stuck at implementing authentication in web-chatbot
+* Approaches :  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Without using Dialogflow's web integration, understanding the need of creating custom chatbot using [Detect Intent API](https://dialogflow.com/docs/sdks#detect_intent_and_agent_api)
+* Learning Detect Intent API of DialogFlow
+* Used Detect Intent API for custom chatbot using Java with google's service account setup
+
