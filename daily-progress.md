@@ -34,3 +34,9 @@
 * Learning Detect Intent API of DialogFlow
 * Used Detect Intent API for custom chatbot using Java with google's service account setup
 
+#### 28/06/18
+* Studied DialogFlow's intents, entities, contexts and follow-up dialogues thoroughly along with proper flow of intent calls using contexts
+* Created intents for unit and thing API calls
+
+#### 29/06/18
+* Challenge : Stuck at connecting ESP8266 DHT sensor to AWS-IOT through iot-platform
