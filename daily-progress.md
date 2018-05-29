@@ -42,3 +42,5 @@
 * Challenge : Stuck at connecting ESP8266 DHT sensor to AWS-IOT through iot-platform
 * Approaches :  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Changing the AWS region to ap-southeast-1 and creating mos-default policy at aws end solved the issues.
+* added answer to _stackoverflow_ community about [how-to-implement-login-in-dialogflow-chatbot](https://stackoverflow.com/questions/49111526/how-to-implement-login-in-dialogflow-chatbot/50592087#50592087)
+
