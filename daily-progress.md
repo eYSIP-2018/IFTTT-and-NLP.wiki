@@ -25,7 +25,7 @@
   2. Using [Google Cloud Functions](https://cloud.google.com/functions/) over AWS lambda
 * Implemented web-hook in Google Cloud Function in JS
 
-#### 26/06/18
+#### 26/05/18
 * Understanding the need of [OAuth2](https://developers.google.com/identity/protocols/OAuth2) for account linking in chatbot
 * Implemented OAuth2 implicit authentication for Google Assistant by creating Java Jersey-endpoint
 * Challenge : Stuck at implementing authentication in web-chatbot
@@ -34,9 +34,9 @@
 * Learning Detect Intent API of DialogFlow
 * Used Detect Intent API for custom chatbot using Java with google's service account setup
 
-#### 28/06/18
+#### 28/05/18
 * Studied DialogFlow's intents, entities, contexts and follow-up dialogues thoroughly along with proper flow of intent calls using contexts
 * Created intents for unit and thing API calls
 
-#### 29/06/18
+#### 29/05/18
 * Challenge : Stuck at connecting ESP8266 DHT sensor to AWS-IOT through iot-platform
