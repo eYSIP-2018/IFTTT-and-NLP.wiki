@@ -40,5 +40,5 @@
 
 #### 29/05/18
 * Challenge : Stuck at connecting ESP8266 DHT sensor to AWS-IOT through iot-platform
-* Approaches :
+* Approaches :  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Changing the AWS region to ap-southeast-1 and creating mos-default policy at aws end solved the issues.
