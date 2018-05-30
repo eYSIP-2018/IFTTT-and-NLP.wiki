@@ -14,7 +14,7 @@
 * Meeting with mentors and understanding project flow 👍 
 * Introduction to [Dialogflow](https://dialogflow.com) and [Rasa NLU](http://rasa.com/)
 * Creating basic Dialogflow agent with single intent
-* Points to choose DialogFlow over Rasa NLU are figured out.
+* Points to choose DialogFlow over Rasa NLU are figured out. ([Check out](https://github.com/eYSIP-2018/IFTTT-and-NLP/wiki/DialogFlow-vs-RasaNLU))
 * Fulfillment of DialogFlow using web-hook is studied
 
 #### 25/05/18 
