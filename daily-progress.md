@@ -45,3 +45,5 @@
 * contributed answer to _stackoverflow_ community about [how-to-implement-login-in-dialogflow-chatbot](https://stackoverflow.com/questions/49111526/how-to-implement-login-in-dialogflow-chatbot/50592087#50592087)
 * created intents for cron and pubsub API calls
 
+#### 30/05/18
+* Agent training with more training phrases
