@@ -52,5 +52,5 @@
 
 #### 31/05/18
 * Challenge : Very low and dramatically changing accuracy of chatbot
-* Approaches : 
+* Approaches :
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rebuilt almost whole DialogFlow agent with entity based learning mechanism.
