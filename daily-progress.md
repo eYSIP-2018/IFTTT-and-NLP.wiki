@@ -27,7 +27,7 @@
 
 #### 26/05/18
 * Understanding the need of [OAuth2](https://developers.google.com/identity/protocols/OAuth2) for account linking in chatbot
-* Implemented OAuth2 implicit authentication for Google Assistant by creating Java Jersey-endpoint
+* Implemented OAuth2 implicit authentication for Google Assistant by creating Java Jersey-endpoint ([Check out](https://github.com/eYSIP-2018/IFTTT-and-NLP/wiki/OAuth2-implicit-authentication-for-Google-Assistant))
 * Challenge : Stuck at implementing authentication in web-chatbot
 * Approaches :  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Without using Dialogflow's web integration, understanding the need of creating custom chatbot using [Detect Intent API](https://dialogflow.com/docs/sdks#detect_intent_and_agent_api)
