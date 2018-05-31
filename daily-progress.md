@@ -49,3 +49,8 @@
 * Agent training with more training phrases
 * Web GUI of chatbot for iot-platform
 * started working on fulfillment part
+
+#### 31/05/18
+* Challenge : Very low and dramatically changing accuracy of chatbot
+* Approaches : 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rebuilt almost whole DialogFlow agent with entity based learning mechanism.
