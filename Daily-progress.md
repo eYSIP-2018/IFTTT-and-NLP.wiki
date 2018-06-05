@@ -54,3 +54,15 @@
 * Challenge : Very low and dramatically changing accuracy of chatbot
 * Approaches :  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rebuilt almost whole DialogFlow agent with entity based learning mechanism.
+
+#### 01/06/18
+* Started working on fulfillment using webhook in nodeJS on Google Cloud Functions.
+
+#### 03/06/18
+* Completed webhook part for deleting of things, units and users as well as getting their information by name.
+
+#### 04/06/18
+* Started working on First progress presentation.
+
+#### 05/06/18
+* Completed webhook part for publish-subscribe APIs.
