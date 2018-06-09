@@ -66,3 +66,12 @@
 
 #### 05/06/18
 * Completed webhook part for publish-subscribe APIs.
+
+#### 06/06/18
+* Completed webhook part for setting, getting and removing parameter values using contexts.
+
+#### 07/06/18
+* First Progress Presentation.
+
+#### 08/06/18
+* Completed webhook part for creating, and updating things, units, devices and users.
