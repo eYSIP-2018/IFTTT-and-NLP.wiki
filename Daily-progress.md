@@ -75,3 +75,52 @@
 
 #### 08/06/18
 * Completed webhook part for creating, and updating things, units, devices and users.
+
+#### 09/06/18
+* Debugging and correcting DialogFlow webhook and adding more API endpoints.
+
+#### 11/06/18
+* Started looking for JS libraries to convert natural Cron phrases to Cron expressions.
+* Working on integrating the assistant into web interface of iot-platform.
+
+#### 12/06/18
+* Started learning about Blockly and it's alternatives.
+* Understanding iot-platform's rules and crons.
+* Started working on Dynamic Entities using Database triggers in iot-platform.
+
+#### 13/06/18
+* Completed the web assistant with the use of "Detect Intent API"
+* Understanding Blockly code generators.
+
+#### 14/06/18
+* Done with Dynamic Entities for Units, things, and devices.
+* Challenge: Unavailability of good JS library to convert English phrases to Cron expressions!
+* Approaches :  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After looking at all the available libraries we decided to build
+our own JavaScript Library (natural-cron.js)
+* Designing the PDA for natural-cron.js and starting to implement it in JS.
+
+#### 15/06/18
+* Working on natural-cron.js library
+
+#### 16/06/18
+* Working on natural-cron.js to allow it to work on different examples of phrases.
+
+#### 18/06/18
+* Integrating "Web Speech API" into web assistant
+* Creating blocks for IFTTT if-condition
+
+#### 19/06/18
+* Worked on code generators to convert IF blocks into JSON String
+* Added crons and attributes to webhook.
+
+#### 20/06/18
+* Started working on Then blocks using blockly
+* Testing and debugging of Assistant
+
+#### 21/06/18
+* Preparing "Progress Presentation II" slides in Latex and testing Assistant with ESP-DHT.
+
+#### 22/06/18
+* Progress Presentation II with Demo
+
