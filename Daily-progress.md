@@ -124,3 +124,18 @@ our own JavaScript Library (natural-cron.js)
 #### 22/06/18
 * Progress Presentation II with Demo
 
+#### 23/06/18
+* Added confirmation dialog to assistant.
+* Completed blocks and generators for Then block
+* Started working on Cron blocks
+* Added attributes to webhook
+
+#### 25/06/18
+* Completed Blocks and generators of IFTTT
+* Understanding Rule formats for AWS IOT
+* Integrated Blockly GUI with iot-platform
+
+#### 26/06/18
+* Implemented Dynamic dropdowns into blocks with proper validations
+* Understanding Save & Restore of blocks & working of VueJS
+* Started working on Save & Restore of blocks using XML
