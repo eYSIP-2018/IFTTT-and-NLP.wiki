@@ -139,3 +139,13 @@ our own JavaScript Library (natural-cron.js)
 * Implemented Dynamic dropdowns into blocks with proper validations
 * Understanding Save & Restore of blocks & working of VueJS
 * Started working on Save & Restore of blocks using XML
+
+#### 27/06/18
+* Worked on Save & Restore of Blockly Blocks
+* Completed Integration of Blockly Workspaces with iot-platform
+
+#### 28/06/18
+* Completed Save & Restore of Blockly
+* Tested working of Blockly for IFTTT
+* Started working on GitHub documentation as well as Code documentation
+* Understanding Multi-language Agents in DialogFlow
