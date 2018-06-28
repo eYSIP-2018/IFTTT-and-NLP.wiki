@@ -23,7 +23,10 @@ You can also use any other cloud functions alternative instead of Google cloud f
 4. Run the server with command "sudo java -jar ./server/build/libs/&lt;name-of-jar-file&gt;" 
 5. In your browser, visit the url "127.0.0.1:8002/install". This will add required tables, and seed data to your iot database 
 6. Visit url "127.0.0.1:8002/login" and login with "admin@e-yantra.org" and "1234567" as password
-7. In the table configset in the database, add following keys and their respective values:
+7. In the table "configset" in the database, add following keys and their respective values:
+
+Have look at "Additional AWS Setup" section below for more details on ARNs.
+
     - `awsKey` (AWS Key of your AWS account)
     - `awsSecret` (AWS Secret key of your AWS account)
     - `endpoint` (IOT endpoint unique to your AWS account)    
@@ -33,5 +36,29 @@ You can also use any other cloud functions alternative instead of Google cloud f
     - `lambdaActuatorArn` (ARN of the lambda function that manages Actuator actions on AWS)
 8. Change the CERT_ROOT under StringConstants class to point to the directory where you want to store thing certificates
 
+***
 
-**Follow this [link for additional AWS setup steps for optional services](https://github.com/manjrekarom/iot-platform/blob/master/AWS-SETUP.md).**
+### Additional AWS Setup
+**Note: You must be an admin IAM user for writing roles and pushing it to AWS.** 
+
+For writing rules on the platform you need to do additional setup on AWS.
+1. For creating rules that interact with other services such as SNS, DynamoDB, AWS IoT & AWS Lambda. This is required for writing rules for storing data in DynamoDB, sending notifications with SNS, invoking lambda functions, actuators to AWS IoT etc.
+    1. Create an IAM role for AWS IoT. A role grants a service like IoT, the right to access other services.
+    2. Give permissions to the roles by attaching policies (AWS IoTFullAccess policy, SNS Full Access policy, DynamoDB policy).
+    3. Put the ARN of this role into configset table as `IoTRoleARN`.
+2. Create three DynamoDB tables to hold corresponding data
+    1. *NotificationDetail*
+          - primaryPartitionKey: ruleName (String)
+    2. *ThingDB*
+          - primarySortKey: timestamp (Number)
+    3. *actuatorStates*
+          - primarySortKey: ruleName (String)
+3. For creating CRON rules
+    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-cron.js) and put it's ARN into configset as a value to the key `lambdaCronArn`.
+    2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
+4. For using notification service
+    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-notification.js) and put it's ARN into configset as a value to the key `lambdaNotificationArn`.
+    2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
+5. For using actuators
+    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-notification.js) and put it's ARN into configset as a value to the key `lambdaActuatorArn`.
+    2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
