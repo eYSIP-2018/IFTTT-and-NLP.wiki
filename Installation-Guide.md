@@ -7,7 +7,8 @@
 6. Create new function with code from `/eYantraWebhook/index.js`
 7. Fill up the "Project" & "Server" details in "fulfillment" JSON in code with your corresponding details of Google Project of DialogFlow agent & iot-platform server respectively.
 8. Get the "access URL" of Cloud function and update it in DialogFlow's fulfillment section.
-9. Go to Google Project page of your DialogFlow agent and create new "Application Credential Key" JSON file and save it somewhere safe in your PC where the server of iot-platform will be hosted. Add "GOOGLE_APPLICATION_CREDENTIALS" in environment variables with path to that JSON key file. Check out [here](https://cloud.google.com/docs/authentication/production) for detailed procedure.
+9. Go to Google Project page of your DialogFlow agent and create new "Application Credential Key" JSON file and save it somewhere safe in your PC where the server of iot-platform will be hosted.
+10. Add "GOOGLE_APPLICATION_CREDENTIALS" in environment variables with path to that JSON key file. Check out [here](https://cloud.google.com/docs/authentication/production) for detailed procedure.
 
 **Note:** make sure to complete the billing process of Cloud functions in order to allow the function to access outbound requests.
 
