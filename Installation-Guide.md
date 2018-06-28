@@ -25,8 +25,6 @@ You can also use any other cloud functions alternative instead of Google cloud f
 6. Visit url "127.0.0.1:8002/login" and login with "admin@e-yantra.org" and "1234567" as password
 7. In the table "configset" in the database, add following keys and their respective values:
 
-Have look at "Additional AWS Setup" section below for more details on ARNs.
-
     - `awsKey` (AWS Key of your AWS account)
     - `awsSecret` (AWS Secret key of your AWS account)
     - `endpoint` (IOT endpoint unique to your AWS account)    
@@ -34,6 +32,9 @@ Have look at "Additional AWS Setup" section below for more details on ARNs.
     - `lambdaCronArn` (ARN of the lambda function that manages cron, requires additional settings)
     - `lambdaNotificationArn` (ARN of the lambda function that manages SNS notification settings)
     - `lambdaActuatorArn` (ARN of the lambda function that manages Actuator actions on AWS)
+
+   (Have look at "Additional AWS Setup" section below for more details on ARNs.)
+
 8. Change the CERT_ROOT under StringConstants class to point to the directory where you want to store thing certificates
 
 ***
