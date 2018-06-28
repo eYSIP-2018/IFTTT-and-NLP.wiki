@@ -55,11 +55,11 @@ For writing rules on the platform you need to do additional setup on AWS.
     3. *actuatorStates*
           - primarySortKey: ruleName (String)
 3. For creating CRON rules
-    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-cron.js) and put it's ARN into configset as a value to the key `lambdaCronArn`.
+    1. Create a [Lambda function](https://github.com/eYSIP-2018/IFTTT-and-NLP/tree/master/LambdaFunctions/lambda-cron) and put it's ARN into configset as a value to the key `lambdaCronArn`.
     2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
 4. For using notification service
-    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-notification.js) and put it's ARN into configset as a value to the key `lambdaNotificationArn`.
+    1. Create a [Lambda function](https://github.com/eYSIP-2018/IFTTT-and-NLP/tree/master/LambdaFunctions/lambda-notification) and put it's ARN into configset as a value to the key `lambdaNotificationArn`.
     2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
 5. For using actuators
-    1. Create a [Lambda function](https://github.com/manjrekarom/iot-platform/blob/master/aws-setup/lambda-notification.js) and put it's ARN into configset as a value to the key `lambdaActuatorArn`.
+    1. Create a [Lambda function](https://github.com/eYSIP-2018/IFTTT-and-NLP/tree/master/LambdaFunctions/lambda-actuator) and put it's ARN into configset as a value to the key `lambdaActuatorArn`.
     2. Assign it a role with policies that give it access to AWS IoT, DynamoDB and SNS.
