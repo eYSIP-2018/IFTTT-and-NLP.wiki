@@ -1,4 +1,4 @@
-### Setting up the DialogFlow Assistant & Webhook
+### Setup DialogFlow Assistant & Webhook
 
 1. Create account on [DialogFlow](https://dialogflow.com/) platform & create new **Agent** with default settings.
 2. Go to the "agent settings" -> "Export and Import" and use "Restore from zip" and choose the zip file `/dialogFlowAssistant/agent.zip`
