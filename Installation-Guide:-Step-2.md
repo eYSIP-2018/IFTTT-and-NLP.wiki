@@ -1,4 +1,4 @@
-### Setting up the IOT-Platform
+### Setup IOT-Platform
 1. Install Java JDK 8, MySQL and Gradle locally and set MySQL username and password to root/root
 2. Create db named "iot"
 3. Go to `/iot-platform/` directory and type "gradle server:fatJar". This generates a .jar inside "./server/build/libs/" file which will create the server on your machine when executed.
