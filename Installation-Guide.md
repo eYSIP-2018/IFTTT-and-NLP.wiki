@@ -6,5 +6,5 @@
 
 ***
 
-* Due to browser security constraints, for the voice input to work in browser, the eYantra server has to be hosted with `https`.
-(If not possible one can use tunnelling services like `pagekite` to enable `https` for testing purpose)
+* Due to browser security constraints, for the voice input to work in browser, the eYantra server has to be hosted with `https`
+(If not possible one can use tunnelling services like `pagekite` to enable `https` for testing purpose).
