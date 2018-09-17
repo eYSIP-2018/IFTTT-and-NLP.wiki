@@ -18,4 +18,5 @@
    (Have look at "Additional AWS Setup" section below for more details on ARNs.)
 
 8. Change the CERT_ROOT under StringConstants class to point to the directory where you want to store thing certificates
-9. Finally change the _Project ID_ at `line 90` in `/iot-platform/server/src/main/java/org/kyantra/resources/HomeResource.java` to the _Project ID_ of your DialogFlow agent.
+9. Finally change the _Project ID_ at `line 90` in
+`/iot-platform/server/src/main/java/org/kyantra/resources/HomeResource.java` to the _Project ID_ of your DialogFlow agent.
